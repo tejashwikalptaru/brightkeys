@@ -94,7 +94,7 @@ jobs:
       - name: Scan with VirusTotal
         id: virustotal
         if: steps.version.outputs.release == 'true' && env.VT_API_KEY != ''
-        uses: crazy-max/ghaction-virustotal@v4
+        uses: crazy-max/ghaction-virustotal@v5
         with:
           vt_api_key: ${{ env.VT_API_KEY }}
           request_rate: 4   # free API tier: 4 requests per minute
